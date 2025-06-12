@@ -8,5 +8,6 @@
 * [Chat Model 接入- Chat Model - 千问](https://github.com/java-ai-tech/spring-ai-summary/blob/main/spring-ai-chat/spring-ai-chat-qwen/README.md)
 * [Chat Memory 实战指南-基于 Local 和 JDBC](https://github.com/java-ai-tech/spring-ai-summary/blob/main/spring-ai-chat-memory/README.md)
 * [redis 向量库](https://github.com/java-ai-tech/spring-ai-summary/blob/main/spring-ai-vector/spring-ai-vector-redis/README.md)
+* [milvus 向量库](https://github.com/java-ai-tech/spring-ai-summary/blob/main/spring-ai-vector/spring-ai-vector-milvus/README.md)
 * [模型评估](https://github.com/java-ai-tech/spring-ai-summary/blob/main/spring-ai-evaluation/README.md)
 * [Tool Calling](https://github.com/java-ai-tech/spring-ai-summary/blob/main/spring-ai-tool-calling/README.md)
